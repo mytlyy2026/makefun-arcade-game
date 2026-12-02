@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>NEON VOIDSTRIKE — Arcade Shooter</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: #05010f radial-gradient(1200px 700px at 50% -10%, #1b0640 0%, #05010f 60%);
+    color: #d9f6ff; font-family: "Segoe UI", system-ui, sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    min-height: 100vh; padding: 14px; gap: 10px; overflow: hidden;
+  }
+  h1.logo {
+    font-size: 26px; letter-spacing: 6px; font-weight: 900; color: #00f0ff;
+    text-shadow: 0 0 8px #00f0ff, 0 0 26px #0077ff, 2px 2px 0 #ff2d95;
+  }
+  h1.logo span { color: #ff2d95; text-shadow: 0 0 8px #ff2d95, 0 0 26px #ff0066, 2px 2px 0 #00f0ff; }
+  #wrap { position: relative; width: 960px; max-width: 96vw; }
+  canvas {
+    display: block; width: 100%; height: auto; background: #070218;
+    border: 2px solid #00f0ff; border-radius: 10px;
+    box-shadow: 0 0 24px rgba(0,240,255,.45), 0 0 80px rgba(255,45,149,.25), inset 0 0 60px rgba(20,0,60,.6);
+    cursor: crosshair;
+  }
+  #help { font-size: 13px; color: #8fd8e8; text-align: center; line-height: 1.7; max-width: 960px; }
+  #help b { color: #ffe74c; } kbd {
+    background: #141038; border: 1px solid #3a2f7a; border-bottom-width: 3px; border-radius: 5px;
+    padding: 0 6px; font-family: inherit; color: #fff; font-size: 12px;
+  }
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; font-size: 12px; color: #a9c6ff; }
+  .legend i { font-style: normal; font-weight: 700; }
+</style>
+</head>
+<body>
+<h1 class="logo">NEON <span>VOIDSTRIKE</span></h1>
+<div id="wrap"><canvas id="cv" width="960" height="640"></canvas></div>
+<div id="help">
+  <b>Move</b> <kbd>W A S D</kbd> / <kbd>← ↑ ↓ →</kbd> or hold <kbd>Mouse</kbd> &nbsp;·&nbsp;
+  <b>Fire</b> <kbd>Space</kbd> / mouse button (auto-aims at cursor) &nbsp;·&nbsp; <b>Bomb</b> <kbd>B</kbd> / right-click &nbsp;·&nbsp; <b>Pause</b> <kbd>P</kbd> &nbsp;·&nbsp; <b>Start / Restart</b> <kbd>Enter</kbd>
+  <div class="legend">
+    <span><i style="color:#ff2d95">◆ SPREAD</i> triple shot</span>
+    <span><i style="color:#00f0ff">⬢ SHIELD</i> one free hit</span>
+    <span><i style="color:#ffe74c">★ RAPID</i> faster fire</span>
+    <span><i style="color:#7CFC00">✚ REPAIR</i> +1 life</span>
+    <span><i style="color:#ff9f1c">⬣ BOMB</i> clears the screen</span>
+    <span>Chain kills to raise your <b>COMBO ×8</b> — grab gold shards for bonus points!</span>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
