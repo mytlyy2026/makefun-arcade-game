@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-action.jpg", "query": "?shot=action" },
+  { "name": "2-boss-fight.jpg", "query": "?shot=boss" },
+  { "name": "3-combo-powerup.jpg", "query": "?shot=combo" },
+  { "name": "4-game-over.jpg", "query": "?shot=over" }
+]
